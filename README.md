@@ -1,6 +1,6 @@
 # planf3 + ChatGPT-Plus OAuth PKCE
 
-![Planf3 ChatGPT PKCE · Project House](assets/project-house-hero.svg)
+![Planf3 ChatGPT PKCE · Project House](assets/project-house-hero.webp)
 
 
 A drop-in ChatGPT-Plus OAuth PKCE login flow that turns a `chatgpt.com` browser login into a refreshable Bearer token, plus planf3 image-gen scripts rewired to use that token against the Codex Responses API. No `sk-...` API key required — your ChatGPT-Plus subscription powers the image work.
